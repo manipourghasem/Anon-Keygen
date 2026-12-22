@@ -12,7 +12,7 @@ Single-page Bitcoin and Ethereum key-pair generator that runs entirely in your b
 
 ## Run
 Open `index.html` (needs internet for two CDN scripts), or serve it: `python -m http.server`.
-`offline.html` embeds everything and works on an air-gapped computer.
+`offline.html` embeds everything and works on an air-gapped computer. I strongly suggest this one for non-educational purposes.
 GitHub Pages: push these files and enable Pages for the branch.
 
 ## Security and disclaimer
@@ -30,4 +30,4 @@ Keys are generated locally in your browser. This site does not store, transmit, 
 - qrcode-generator 1.4.4 (CDN with SRI)
 - bitcoinjs-lib 7.0.0, ecpair 3.0.0, @bitcoinerlab/secp256k1 1.2.0 (bundled inline with esbuild, as no official browser build is published). @bitcoinerlab/secp256k1 is a pure-JS replacement for tiny-secp256k1, so no WebAssembly loader is needed.
 
-All JavaScript libraries are MIT licensed.
+All libraries are MIT licensed.
